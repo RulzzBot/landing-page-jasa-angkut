@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mitra Angkut — Transportasi & Pengiriman Barang</title>
+<link rel="stylesheet" href="mitra.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- ============ NAVBAR ============ -->
+<header class="nav">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="#beranda" class="brand">
+        <span class="brand-mark">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 3h13v13H1z"/><path d="M14 8h4l3 3v5h-7z"/><circle cx="6" cy="19" r="2"/><circle cx="17" cy="19" r="2"/></svg>
+        </span>
+        <span>NSW Transport<small>Transportasi &amp; Pengiriman</small></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="#beranda">Beranda</a>
+        <a href="#layanan">Layanan</a>
+        <a href="#cara-kerja">Cara Kerja</a>
+        <a href="#cek-harga">Cek Harga</a>
+        <a href="#tracking">Tracking</a>
+        <a href="#tentang">Tentang Kami</a>
+      </nav>
+      <div class="nav-cta">
+        <button class="btn btn-primary btn-sm" data-order>Pesan Sekarang</button>
+      </div>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navDrawer" aria-label="Buka menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+    <div class="nav-drawer" id="navDrawer">
+      <a href="#beranda">Beranda</a>
+      <a href="#layanan">Layanan</a>
+      <a href="#cara-kerja">Cara Kerja</a>
+      <a href="#cek-harga">Cek Harga</a>
+      <a href="#tracking">Tracking</a>
+      <a href="#tentang">Tentang Kami</a>
+      <button class="btn btn-primary btn-block" data-order>Pesan Sekarang</button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="beranda" data-page="beranda">
+  <div class="container hero-grid">
+    <div>
+      <h1>Solusi transportasi &amp; pengiriman barang yang mudah dan terpercaya</h1>
+      <p class="lead">Layanan transportasi dan pengiriman barang dengan proses yang mudah, cepat, dan sesuai kebutuhan Anda.</p>
+      <div class="hero-actions">
+        <button class="btn btn-primary" data-order>Pesan Sekarang</button>
+        <a class="btn btn-ghost" href="#cek-harga">Cek Estimasi Harga</a>
+      </div>
+      <p class="hero-note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+        Melayani pengiriman dalam kota dan antar kota, setiap hari 07.00–20.00.
+      </p>
+    </div>
+
+    <div class="hero-art">
+      <svg viewBox="0 0 560 400" role="img" aria-label="Ilustrasi mobil pikap mengangkut barang, sayuran, dan peralatan">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#E7F0FA"/><stop offset="100%" stop-color="#F7FBFF"/>
+          </linearGradient>
+        </defs>
+        <rect width="560" height="400" rx="18" fill="url(#sky)"/>
+        <!-- hills -->
+        <path d="M0 300 Q90 240 190 296 T400 288 T560 300 V400 H0Z" fill="#D9E8F7"/>
+        <!-- road -->
+        <rect x="0" y="318" width="560" height="82" fill="#C3D6E9"/>
+        <rect x="0" y="318" width="560" height="5" fill="#A9C4DD"/>
+        <g fill="#F3F8FD">
+          <rect x="30" y="360" width="50" height="7" rx="3.5"/>
+          <rect x="120" y="360" width="50" height="7" rx="3.5"/>
+          <rect x="210" y="360" width="50" height="7" rx="3.5"/>
+          <rect x="300" y="360" width="50" height="7" rx="3.5"/>
+          <rect x="390" y="360" width="50" height="7" rx="3.5"/>
+          <rect x="480" y="360" width="50" height="7" rx="3.5"/>
+        </g>
+        <!-- cargo in the back -->
+        <g>
+          <rect x="128" y="172" width="86" height="72" rx="8" fill="#F2A20C"/>
+          <rect x="128" y="199" width="86" height="9" fill="#C77F00"/>
+          <rect x="166" y="172" width="10" height="72" fill="#C77F00"/>
+          <rect x="222" y="196" width="66" height="48" rx="7" fill="#14508F"/>
+          <rect x="222" y="216" width="66" height="7" fill="#0C2B4B"/>
+          <!-- vegetable crate -->
+          <rect x="296" y="204" width="62" height="40" rx="6" fill="#1F8A5B"/>
+          <g fill="#7FD3A8">
+            <circle cx="312" cy="202" r="10"/><circle cx="330" cy="197" r="12"/><circle cx="348" cy="203" r="9"/>
+          </g>
+          <g stroke="#0F5F3E" stroke-width="3" stroke-linecap="round">
+            <path d="M296 216h62M296 230h62"/>
+          </g>
+        </g>
+        <!-- truck body -->
+        <path d="M108 244h268v52a10 10 0 0 1-10 10H118a10 10 0 0 1-10-10z" fill="#14508F"/>
+        <path d="M376 212h52l44 48v36a10 10 0 0 1-10 10h-86z" fill="#1A66B5"/>
+        <path d="M388 224h34l32 34h-66z" fill="#BBD9F5"/>
+        <rect x="108" y="244" width="268" height="12" fill="#0C2B4B" opacity=".35"/>
+        <!-- wheels -->
+        <g>
+          <circle cx="172" cy="306" r="30" fill="#0C2B4B"/><circle cx="172" cy="306" r="13" fill="#D9E8F7"/>
+          <circle cx="418" cy="306" r="30" fill="#0C2B4B"/><circle cx="418" cy="306" r="13" fill="#D9E8F7"/>
+        </g>
+        <!-- headlight + motion lines -->
+        <rect x="466" y="272" width="10" height="14" rx="4" fill="#F2A20C"/>
+        <g stroke="#9DBFDF" stroke-width="6" stroke-linecap="round">
+          <path d="M40 232h56"/><path d="M18 262h44"/><path d="M52 292h34"/>
+        </g>
+        <!-- package badge -->
+        <g transform="translate(56,74)">
+          <rect x="0" y="0" width="180" height="62" rx="16" fill="#FFFFFF" opacity=".92"/>
+          <rect x="14" y="16" width="30" height="30" rx="7" fill="#E7F0FA"/>
+          <path d="M22 26h14v14H22z" fill="none" stroke="#14508F" stroke-width="2.5" stroke-linejoin="round"/>
+          <path d="M22 31h14" stroke="#14508F" stroke-width="2.5"/>
+          <text x="56" y="30" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" fill="#0C2B4B">Barang aman</text>
+          <text x="56" y="47" font-family="Plus Jakarta Sans, sans-serif" font-size="12" fill="#556C86">Diantar tepat waktu</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRUST STRIP ============ -->
+<section class="trust" data-page="beranda">
+  <div class="container trust-grid">
+    <div class="trust-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.4 8.7-8 10-4.6-1.3-8-5-8-10V6z"/></svg>
+      <div><strong>Barang diasuransikan pengemudi</strong><span>Dicek bersama sebelum berangkat</span></div>
+    </div>
+    <div class="trust-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+      <div><strong>Respons di bawah 15 menit</strong><span>Konfirmasi lewat WhatsApp</span></div>
+    </div>
+    <div class="trust-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+      <div><strong>Jangkauan dalam &amp; antar kota</strong><span>Sampai ke alamat rumah</span></div>
+    </div>
+    <div class="trust-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h13v9H3z"/><path d="M16 9h3l2 3v3h-5z"/><circle cx="7" cy="18" r="1.8"/><circle cx="18" cy="18" r="1.8"/></svg>
+      <div><strong>Motor, pikap, sampai truk</strong><span>Armada menyesuaikan muatan</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LAYANAN ============ -->
+<section class="section" id="layanan" data-page="layanan">
+  <div class="container">
+    <div class="head">
+      <h2>Layanan kami</h2>
+      <p>Satu nomor untuk semua kebutuhan angkut, antar, dan belanja harian Anda.</p>
+    </div>
+    <div class="svc-grid" id="svcGrid">
+      <!-- cards injected by script -->
+    </div>
+  </div>
+</section>
+
+<!-- ============ CEK ESTIMASI HARGA ============ -->
+<section class="section section--tint" id="cek-harga" data-page="cek-harga">
+  <div class="container">
+    <div class="head">
+      <h2>Cek estimasi harga</h2>
+      <p>Isi lokasi dan perkiraan jarak, lalu lihat kisaran biayanya sebelum memesan.</p>
+    </div>
+
+    <div class="est-grid">
+      <form class="card" id="estForm" novalidate>
+        <div class="field-2">
+          <div class="field" id="f-pickup">
+            <label for="pickup">Lokasi penjemputan</label>
+            <input class="control" id="pickup" name="pickup" type="text" placeholder="Contoh: Pasar Cepu" autocomplete="off">
+            <div class="err">Isi lokasi penjemputan dulu.</div>
+          </div>
+          <div class="field" id="f-dropoff">
+            <label for="dropoff">Lokasi tujuan</label>
+            <input class="control" id="dropoff" name="dropoff" type="text" placeholder="Contoh: Blora kota" autocomplete="off">
+            <div class="err">Isi lokasi tujuan dulu.</div>
+          </div>
+        </div>
+
+        <div class="field" id="f-jenis">
+          <label for="jenis">Jenis barang / layanan</label>
+          <select class="control" id="jenis" name="jenis">
+            <option value="">Pilih jenis barang atau layanan</option>
+          </select>
+          <div class="err">Pilih salah satu layanan.</div>
+        </div>
+
+        <div class="field-2">
+          <div class="field" id="f-jarak">
+            <label for="jarak">Perkiraan jarak <span class="hint">(km)</span></label>
+            <input class="control" id="jarak" name="jarak" type="number" min="1" max="500" step="1" placeholder="15" inputmode="numeric">
+            <div class="err">Masukkan jarak antara 1–500 km.</div>
+          </div>
+          <div class="field">
+            <label for="berat">Perkiraan muatan</label>
+            <select class="control" id="berat" name="berat">
+              <option value="1">Ringan — sampai 20 kg</option>
+              <option value="1.25">Sedang — 20–100 kg</option>
+              <option value="1.6">Berat — di atas 100 kg</option>
+            </select>
+          </div>
+        </div>
+
+        <button class="btn btn-accent btn-block" type="submit">Hitung Estimasi</button>
+      </form>
+
+      <aside class="result" id="estResult" aria-live="polite">
+        <h3>Hasil estimasi</h3>
+        <p class="result-empty" id="estEmpty">Hasil perhitungan akan tampil di sini setelah Anda menekan “Hitung Estimasi”.</p>
+
+        <div class="result-body" id="estBody">
+          <div class="result-row" style="border:0;padding-bottom:0">
+            <span>Estimasi harga</span>
+          </div>
+          <div class="result-figure" id="rPrice">Rp 0</div>
+          <div style="height:14px"></div>
+          <div class="result-row"><span>Rute</span><strong id="rRoute">—</strong></div>
+          <div class="result-row"><span>Estimasi jarak</span><strong id="rDist">—</strong></div>
+          <div class="result-row"><span>Layanan</span><strong id="rService">—</strong></div>
+          <div class="result-row"><span>Rincian</span><strong id="rBreak">—</strong></div>
+          <p class="result-note">Angka di atas adalah <strong style="color:#fff">perkiraan harga</strong>, bukan harga final. Harga pasti dikonfirmasi petugas kami setelah mengecek alamat dan muatan.</p>
+          <button class="btn btn-accent btn-block" type="button" id="orderFromEst">Pesan dengan estimasi ini</button>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CARA KERJA ============ -->
+<section class="section" id="cara-kerja" data-page="cara-kerja">
+  <div class="container">
+    <div class="head">
+      <h2>Pesan lebih mudah</h2>
+      <p>Empat langkah, tanpa aplikasi tambahan dan tanpa biaya pendaftaran.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <h3>Pilih layanan</h3>
+        <p>Tentukan kebutuhan Anda: kirim barang, angkut muatan, antar penumpang, atau belanja sembako.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <h3>Masukkan lokasi</h3>
+        <p>Sebutkan titik penjemputan dan tujuan. Patokan seperti nama pasar atau masjid sudah cukup.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <h3>Dapatkan estimasi harga</h3>
+        <p>Kisaran biaya langsung muncul, jadi Anda bisa menyiapkan anggaran sejak awal.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">04</div>
+        <h3>Pesanan diproses</h3>
+        <p>Petugas menghubungi Anda untuk konfirmasi, lalu barang dijemput dan diantar sesuai jadwal.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRACKING ============ -->
+<section class="section track" id="tracking" data-page="tracking">
+  <div class="container">
+    <h2>Lacak pengiriman Anda</h2>
+    <p class="track-lead">Pantau proses pengiriman barang Anda dengan mudah. Masukkan nomor pesanan yang dikirim petugas lewat WhatsApp.</p>
+
+    <div class="track-panel">
+      <form class="track-form" id="trackForm" novalidate>
+        <label for="trackNo" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Nomor pesanan</label>
+        <input id="trackNo" type="text" placeholder="Masukkan nomor pesanan (contoh: MA-2401)" autocomplete="off">
+        <button class="btn btn-accent" type="submit">Lacak Pengiriman</button>
+      </form>
+
+      <p class="track-samples">Belum punya nomor? Coba contoh:
+        <button type="button" data-sample="MA-2401">MA-2401</button>·
+        <button type="button" data-sample="MA-2402">MA-2402</button>·
+        <button type="button" data-sample="MA-2403">MA-2403</button>
+      </p>
+
+      <div class="track-error" id="trackError"></div>
+
+      <div class="track-result" id="trackResult">
+        <div class="track-meta">
+          <div><span>Nomor pesanan</span><strong id="tNo">—</strong></div>
+          <div><span>Layanan</span><strong id="tService">—</strong></div>
+          <div><span>Tujuan</span><strong id="tDest">—</strong></div>
+        </div>
+        <div class="timeline" id="tTimeline"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MENGAPA MEMILIH KAMI ============ -->
+<section class="section" id="tentang" data-page="tentang">
+  <div class="container">
+    <div class="head">
+      <h2>Mengapa memilih kami?</h2>
+      <p>Usaha lokal yang dikelola langsung oleh pemiliknya, jadi setiap pesanan diurus secara pribadi.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M14.5 9.5c-.6-.8-1.6-1.2-2.6-1.2-1.6 0-2.6.8-2.6 1.9 0 2.6 5.4 1.3 5.4 3.9 0 1.1-1.1 1.9-2.8 1.9-1.1 0-2.1-.4-2.7-1.2"/><path d="M12 6.5v11"/></svg>
+        <h3>Harga terjangkau</h3>
+        <p>Tarif jelas sejak awal, tanpa biaya tersembunyi di akhir.</p>
+      </div>
+      <div class="why">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>
+        <h3>Pengiriman cepat</h3>
+        <p>Pesanan dalam kota umumnya dijemput di hari yang sama.</p>
+      </div>
+      <div class="why">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5c1 1 2.2 1.5 3.5 1.5s2.5-.5 3.5-1.5"/><path d="M9 9.5h.01M15 9.5h.01"/></svg>
+        <h3>Pelayanan ramah</h3>
+        <p>Dibantu sampai paham, termasuk untuk pelanggan yang baru pertama kali.</p>
+      </div>
+      <div class="why">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10M4 12h16M4 18h7"/><circle cx="18" cy="6" r="2"/><circle cx="15" cy="18" r="2"/></svg>
+        <h3>Layanan sesuai kebutuhan</h3>
+        <p>Kendaraan dan jadwal disesuaikan dengan jenis muatan Anda.</p>
+      </div>
+      <div class="why">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg>
+        <h3>Mudah dipesan</h3>
+        <p>Cukup isi formulir atau chat WhatsApp, tidak perlu unduh aplikasi.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROMO ============ -->
+<section class="section section--tint" data-page="beranda">
+  <div class="container">
+    <div class="promo">
+      <div>
+        <h2>Butuh jasa transportasi atau pengiriman?</h2>
+        <p>Hubungi kami dan dapatkan layanan sesuai kebutuhan Anda. Kami juga aktif di Facebook, TikTok, dan Google Maps.</p>
+      </div>
+      <div class="promo-actions">
+        <button class="btn btn-white" data-order>Pesan Sekarang</button>
+        <a class="btn btn-outline-light" id="waLink" href="#" target="_blank" rel="noopener">Hubungi Kami</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONI ============ -->
+<section class="section" data-page="beranda">
+  <div class="container">
+    <div class="head head--center">
+      <h2>Kata pelanggan</h2>
+      <p>Cerita singkat dari pelanggan yang rutin menggunakan layanan kami.</p>
+    </div>
+    <div class="tst-grid">
+      <div class="tst">
+        <div class="stars" aria-label="5 dari 5"></div>
+        <p>Barang dagangan saya diantar tepat waktu dan dikemas rapi. Harganya juga sesuai dengan estimasi yang diberikan di awal.</p>
+        <div class="tst-person"><span class="avatar">P</span><div><strong>Pelanggan Pengiriman Barang</strong><span>Pemilik toko kelontong</span></div></div>
+      </div>
+      <div class="tst">
+        <div class="stars" aria-label="5 dari 5"></div>
+        <p>Saya pesan untuk angkut hasil panen ke pasar. Sopirnya membantu naik-turunkan muatan, jadi tidak repot sendiri.</p>
+        <div class="tst-person"><span class="avatar">P</span><div><strong>Pelanggan Sayur &amp; Hasil Tani</strong><span>Petani lokal</span></div></div>
+      </div>
+      <div class="tst">
+        <div class="stars" aria-label="5 dari 5"></div>
+        <p>Pemesanannya gampang, tinggal chat lalu langsung dibalas. Cocok untuk saya yang kurang paham aplikasi.</p>
+        <div class="tst-person"><span class="avatar">P</span><div><strong>Pelanggan Transportasi Penumpang</strong><span>Warga sekitar</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <a href="#beranda" class="brand">
+          <span class="brand-mark">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 3h13v13H1z"/><path d="M14 8h4l3 3v5h-7z"/><circle cx="6" cy="19" r="2"/><circle cx="17" cy="19" r="2"/></svg>
+          </span>
+          <span>NSW Transport<small>Transportasi &amp; Pengiriman</small></span>
+        </a>
+        <p>Usaha lokal yang melayani pengiriman barang, transportasi penumpang, penyediaan sembako, sayur dan hasil tani, serta produk water heater dan teknologi.</p>
+        <div class="social">
+          <a href="#" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 22v-8h2.7l.4-3.1h-3.1V8.9c0-.9.25-1.5 1.55-1.5h1.65V4.6c-.3 0-1.3-.1-2.4-.1-2.4 0-4.05 1.45-4.05 4.15v2.25H7.5V14h2.75v8z"/></svg></a>
+          <a href="#" aria-label="TikTok" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3h-2.7v12.2a2.3 2.3 0 1 1-2.3-2.3c.2 0 .45.03.65.1v-2.75a5.4 5.4 0 0 0-.65-.05 5.05 5.05 0 1 0 5.05 5.05V9.6a6.4 6.4 0 0 0 3.7 1.18V8.05A3.7 3.7 0 0 1 16.5 4.4z"/></svg></a>
+          <a href="#" aria-label="Google Maps" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></a>
+        </div>
+      </div>
+
+      <div class="foot-col">
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#layanan">Layanan</a></li>
+          <li><a href="#cara-kerja">Cara Kerja</a></li>
+          <li><a href="#cek-harga">Cek Harga</a></li>
+          <li><a href="#tracking">Tracking</a></li>
+        </ul>
+      </div>
+
+      <div class="foot-col">
+        <h4>Layanan</h4>
+        <ul>
+          <li><a href="#layanan">Pengiriman Barang</a></li>
+          <li><a href="#layanan">Transportasi Penumpang</a></li>
+          <li><a href="#layanan">Angkut Barang</a></li>
+          <li><a href="#layanan">Sembako &amp; Bahan Pokok</a></li>
+          <li><a href="#layanan">Sayur &amp; Hasil Tani</a></li>
+          <li><a href="#layanan">Water Heater &amp; Teknologi</a></li>
+        </ul>
+      </div>
+
+      <div class="foot-col">
+        <h4>Kontak</h4>
+        <ul>
+          <li><span>WhatsApp: 0882-0058-35557</span></li>
+          <li><span>Telepon: (0296) xxx-xxx</span></li>
+          <li><span>Email: jasaangkut@gmail.com</span></li>
+          <li><span>Alamat: Jl. Wijaya Kusuma No. [01]</span></li>
+          <li><span>Jam buka: 24 Jam</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> Mitra Angkut. Seluruh hak cipta dilindungi.</span>
+      <span>Harga yang tampil di situs ini bersifat estimasi.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ MODAL PESAN ============ -->
+<div class="modal" id="orderModal" role="dialog" aria-modal="true" aria-labelledby="orderTitle">
+  <div class="modal-box">
+    <div class="modal-head">
+      <div>
+        <h3 id="orderTitle">Pesan sekarang</h3>
+        <p>Isi data berikut. Petugas kami akan menghubungi Anda untuk konfirmasi harga dan jadwal.</p>
+      </div>
+      <button class="modal-close" id="modalClose" aria-label="Tutup">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <form id="orderForm" novalidate>
+      <div class="field" id="f-nama">
+        <label for="o-nama">Nama</label>
+        <input class="control" id="o-nama" type="text" placeholder="Nama lengkap Anda">
+        <div class="err">Nama belum diisi.</div>
+      </div>
+      <div class="field" id="f-hp">
+        <label for="o-hp">Nomor WhatsApp</label>
+        <input class="control" id="o-hp" type="tel" inputmode="numeric" placeholder="08xxxxxxxxxx">
+        <div class="err">Masukkan nomor WhatsApp yang aktif (minimal 9 angka).</div>
+      </div>
+      <div class="field" id="f-olayanan">
+        <label for="o-layanan">Layanan</label>
+        <select class="control" id="o-layanan"><option value="">Pilih layanan</option></select>
+        <div class="err">Pilih layanan yang Anda butuhkan.</div>
+      </div>
+      <div class="field-2">
+        <div class="field" id="f-ojemput">
+          <label for="o-jemput">Lokasi penjemputan</label>
+          <input class="control" id="o-jemput" type="text" placeholder="Contoh: Pasar Cepu">
+          <div class="err">Isi lokasi penjemputan.</div>
+        </div>
+        <div class="field" id="f-otujuan">
+          <label for="o-tujuan">Lokasi tujuan</label>
+          <input class="control" id="o-tujuan" type="text" placeholder="Contoh: Blora kota">
+          <div class="err">Isi lokasi tujuan.</div>
+        </div>
+      </div>
+      <div class="field">
+        <label for="o-catatan">Catatan <span class="hint">(opsional)</span></label>
+        <textarea class="control" id="o-catatan" rows="3" placeholder="Jenis barang, jumlah, atau waktu penjemputan yang diinginkan"></textarea>
+      </div>
+      <button class="btn btn-primary btn-block" type="submit">Kirim Pesanan</button>
+    </form>
+
+    <div class="modal-ok" id="orderOk">
+      <div class="tick">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+      </div>
+      <h3>Pesanan terkirim</h3>
+      <p>Simpan nomor pesanan Anda untuk melacak pengiriman.</p>
+      <span class="order-code" id="orderCode">MA-0000</span>
+      <p>Petugas kami akan menghubungi Anda lewat WhatsApp dalam waktu singkat.</p>
+      <a class="btn btn-accent btn-block" id="orderWa" href="#" target="_blank" rel="noopener">Lanjutkan ke WhatsApp</a>
+      <button class="btn btn-ghost btn-block" id="orderDone" type="button" style="margin-top:10px">Tutup</button>
+    </div>
+  </div>
+</div>
+<script src="mitra.js"></script>
+</body>
+</html>
